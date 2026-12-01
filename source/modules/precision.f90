@@ -33,9 +33,9 @@ module PRECISION
   integer, parameter :: bytes_dp = 8
   integer, parameter :: bytes_qp = 16
   integer, parameter :: bytes_db = bytes_dp, bytes_sg = bytes_sp
-  integer, parameter :: sp = bytes_sp
-  integer, parameter :: dp = bytes_dp
-  integer, parameter :: qp = bytes_qp
+  integer, parameter :: sp = selected_real_kind( 6,   37)
+  integer, parameter :: dp = selected_real_kind(15,  307)
+  integer, parameter :: qp = selected_real_kind(33, 4931)
   integer, parameter :: db = dp
   integer, parameter :: sg = sp
 !
